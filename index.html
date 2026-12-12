@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Riyaz — IT Support, Data Analyst and Machine Learning Engineer.">
+  <title>Mohamed Riyaz — IT & Data Professional</title>
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem("theme");
+        const theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">MR</div>
+    <div class="loader-line"><span></span></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Mohamed Riyaz home">
+        <span class="brand-mark">MR</span>
+        <span class="brand-name">Mohamed Riyaz</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Journey</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+          <span class="theme-sun" aria-hidden="true"></span>
+          <span class="theme-moon" aria-hidden="true"></span>
+        </button>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="availability reveal">
+            <span></span> Immediately available
+          </div>
+          <p class="hero-kicker reveal">IT Support · Data Analytics · Machine Learning</p>
+          <h1 class="hero-title reveal">
+            <span>Turning complex</span>
+            <strong>systems into</strong>
+            <em>clear solutions.</em>
+          </h1>
+          <p class="hero-lead reveal">Computer Science graduate focused on reliable IT operations, data-driven decisions and practical machine learning.</p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#work">Explore my work <span>↗</span></a>
+            <a class="button button-secondary" href="MOHAMED%20RIYAZ%20CV.pdf" target="_blank" rel="noopener">Download CV <span>↓</span></a>
+          </div>
+        </div>
+
+        <div class="portrait-stage reveal">
+          <div class="portrait-orbit orbit-one"></div>
+          <div class="portrait-orbit orbit-two"></div>
+          <div class="portrait-card">
+            <img src="Riyaz BW.jpeg" alt="Mohamed Riyaz" class="portrait" fetchpriority="high">
+            <div class="portrait-label">
+              <span>Available</span>
+              <strong>Immediately</strong>
+            </div>
+          </div>
+          <div class="floating-chip chip-top"><span>01</span> IT &amp; Systems</div>
+          <div class="floating-chip chip-bottom"><span>02</span> Data &amp; AI</div>
+        </div>
+      </div>
+      <div class="hero-footer reveal">
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/mohamedriyaz247" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/mohamedriyaz247" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="mailto:mdriyaz247@outlook.com">Email ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Professional skills">
+      <div class="ticker-track">
+        <span>IT Support</span><i>✦</i><span>Data Analysis</span><i>✦</i><span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>Machine Learning</span><i>✦</i><span>Computer Vision</span><i>✦</i>
+        <span>IT Support</span><i>✦</i><span>Data Analysis</span><i>✦</i><span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>Machine Learning</span><i>✦</i><span>Computer Vision</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section about-section" id="about">
+      <div class="section-label reveal"><span>01</span> Profile</div>
+      <div class="about-grid">
+        <h2 class="section-title reveal">Technical range.<br><em>Human approach.</em></h2>
+        <div class="about-copy reveal">
+          <p>I bring together IT fundamentals, analytical thinking and hands-on engineering to solve problems with clarity. From cleaning datasets to diagnosing systems, I focus on practical outcomes and dependable execution.</p>
+          <div class="capability-pills">
+            <span>Windows Support</span><span>Python</span><span>SQL</span><span>Microsoft 365</span><span>Power BI</span><span>Computer Vision</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section expertise-section" id="expertise">
+      <div class="section-top reveal">
+        <div>
+          <div class="section-label"><span>02</span> Expertise</div>
+          <h2 class="section-title">What I bring<br><em>to the table.</em></h2>
+        </div>
+        <p>Three connected disciplines, one structured approach: investigate, improve and document.</p>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card reveal">
+          <div class="card-number">01</div>
+          <div class="card-icon">⌘</div>
+          <h3>IT &amp; Systems</h3>
+          <p>Hardware, software, Windows, Microsoft 365, networking and remote support with structured troubleshooting.</p>
+          <ul><li>Windows administration</li><li>TCP/IP · DNS · DHCP · VPN</li><li>Printer &amp; Wi-Fi support</li></ul>
+        </article>
+        <article class="expertise-card featured reveal">
+          <div class="card-number">02</div>
+          <div class="card-icon">◫</div>
+          <h3>Data &amp; Analytics</h3>
+          <p>Transforming raw data into meaningful patterns through Python, SQL, visualization and exploratory analysis.</p>
+          <ul><li>Pandas · NumPy · Matplotlib</li><li>SQL &amp; database querying</li><li>Power BI fundamentals</li></ul>
+        </article>
+        <article class="expertise-card reveal">
+          <div class="card-number">03</div>
+          <div class="card-icon">◇</div>
+          <h3>AI &amp; Development</h3>
+          <p>Building practical machine learning, NLP and computer vision solutions with clean, responsive interfaces.</p>
+          <ul><li>Scikit-learn · NLP</li><li>OpenCV · image processing</li><li>HTML · CSS · JavaScript</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-top reveal">
+        <div>
+          <div class="section-label"><span>03</span> Selected projects</div>
+          <h2 class="section-title">Ideas made<br><em>tangible.</em></h2>
+        </div>
+        <div class="project-filter" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="ai" type="button">AI</button>
+          <button class="filter" data-filter="web" type="button">Web</button>
+        </div>
+      </div>
+      <div class="work-grid">
+        <article class="project-card reveal" data-category="ai" tabindex="0" data-project="sentiment">
+          <div class="project-visual sentiment-visual">
+            <div class="visual-grid"></div>
+            <div class="sentiment-panel">
+              <div class="panel-head"><span>Review classifier</span><span>94%</span></div>
+              <div class="review-bar"><i></i></div>
+              <div class="review-tags"><span>Positive</span><span>Negative</span></div>
+            </div>
+          </div>
+          <div class="project-meta"><span>NLP &amp; Machine Learning</span><button type="button" aria-label="View Sentiment Analysis details">↗</button></div>
+          <h3>IMDb Sentiment Analysis</h3>
+          <p>Text preprocessing, TF-IDF feature extraction and Scikit-learn classification.</p>
+        </article>
+        <article class="project-card reveal" data-category="web" tabindex="0" data-project="streaming">
+          <div class="project-visual streaming-visual">
+            <div class="stream-nav"><b>hotstar</b><span>Movies</span><span>Shows</span></div>
+            <div class="stream-hero"><div><small>FEATURED</small><strong>Stream<br>Something.</strong></div></div>
+          </div>
+          <div class="project-meta"><span>2024 · Front-end</span><button type="button" aria-label="View Streaming Website details">↗</button></div>
+          <h3>Streaming Platform Clone</h3>
+          <p>Responsive interface prototype inspired by a modern entertainment platform.</p>
+        </article>
+        <article class="project-card reveal" data-category="ai" tabindex="0" data-project="motion">
+          <div class="project-visual motion-visual">
+            <div class="video-frame">
+              <div class="motion-box"></div>
+              <div class="scan-line"></div>
+            </div>
+            <div class="motion-status"><span></span> Movement detected</div>
+          </div>
+          <div class="project-meta"><span>2023 · Computer Vision</span><button type="button" aria-label="View Moving Object Detection details">↗</button></div>
+          <h3>Moving Object Detection</h3>
+          <p>Real-time movement identification using Python, OpenCV and frame processing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="section-top reveal">
+        <div>
+          <div class="section-label"><span>04</span> Journey</div>
+          <h2 class="section-title">Experience &amp;<br><em>education.</em></h2>
+        </div>
+        <a class="text-link" href="MOHAMED%20RIYAZ%20CV.pdf" target="_blank" rel="noopener">View full CV ↗</a>
+      </div>
+      <div class="timeline">
+        <article class="timeline-row reveal">
+          <time>Aug 2025 — Jul 2026</time>
+          <div><span>Coimbatore, India</span><h3>IT &amp; Data Associate</h3><p>HI SHELL · Data processing, SQL, Python analysis and first-level technical troubleshooting.</p></div>
+        </article>
+        <article class="timeline-row reveal">
+          <time>2024</time>
+          <div><span>Chennai, India</span><h3>Front-End Development Intern</h3><p>Edunet · Responsive interfaces, JavaScript debugging and GitHub project management.</p></div>
+        </article>
+        <article class="timeline-row reveal">
+          <time>2023</time>
+          <div><span>Chennai, India</span><h3>AI Intern</h3><p>Pantech Solutions · Moving-object detection with Python and OpenCV.</p></div>
+        </article>
+        <article class="timeline-row reveal">
+          <time>2021 — 2025</time>
+          <div><span>India</span><h3>B.Tech, Computer Science &amp; Engineering</h3><p>B.S. Abdur Rahman Crescent Institute of Science and Technology.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-grid">
+          <div>
+            <div class="section-label"><span>05</span> Contact</div>
+            <h2>Have a role or<br><em>project in mind?</em></h2>
+          </div>
+          <div class="contact-copy">
+            <p>Open to entry-level opportunities across IT support, data analysis, software development and data science.</p>
+            <a class="button button-primary" href="mailto:mdriyaz247@outlook.com">mdriyaz247@outlook.com <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">MR</span><span class="brand-name">Mohamed Riyaz</span></a>
+    <p>Mohamed Riyaz</p>
+    <div class="footer-links"><a href="https://www.linkedin.com/in/mohamedriyaz247" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/mohamedriyaz247" target="_blank" rel="noopener">GitHub</a></div>
+  </footer>
+
+  <dialog class="project-modal" id="projectModal">
+    <button class="modal-close" type="button" aria-label="Close project details">×</button>
+    <p class="modal-type" id="modalType"></p>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription"></p>
+    <div class="modal-tags" id="modalTags"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
